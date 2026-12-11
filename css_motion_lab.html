@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSS Motion Lab</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="eyebrow">Learn by experimenting</div>
+  <h1>CSS <span>Motion Lab</span></h1>
+  <p>Explore eight beginner-friendly CSS effects. Hover over the buttons and cards, and watch the animations bring the page to life.</p>
+</header>
+<main>
+  <div class="section-title"><h2>Hover effects</h2></div>
+  <section class="grid">
+    <article class="card">
+      <div class="tag">Practical 01 · Transition</div>
+      <h3>Smooth Button Transition</h3>
+      <p>Hover over the button to smoothly change its background color.</p>
+      <div class="demo"><button class="smooth-btn">Hover over me</button></div>
+    </article>
+    <article class="card"><div class="tag">Practical 02 · Transform</div><h3>Hover Scale Effect</h3><p>The button grows slightly when your pointer moves over it.</p><div class="demo"><button class="scale-btn">Make me bigger</button></div></article>
+    <article class="card"><div class="tag">Practical 03 · Box shadow</div><h3>Interactive Card</h3><p>Hover over the mini card to lift it and reveal a shadow.</p><div class="demo"><div class="interactive-card"><strong>✨ Creative ideas</strong><br><small>Hover to lift this card</small></div></div></article>
+  </section>
+  <div class="section-title"><h2>CSS animations</h2></div>
+  <section class="grid">
+    <article class="card"><div class="tag">Practical 04 · Keyframes</div><h3>Rotating Animation</h3><p>This element continuously rotates using <code>@keyframes</code>.</p><div class="demo"><div class="spinner" aria-label="Rotating circle"></div></div></article>
+    <article class="card"><div class="tag">Practical 05 · Translate</div><h3>Moving Box Animation</h3><p>Watch the box travel from one side of the track to the other.</p><div class="demo" style="width:100%"><div class="track"><div class="moving-box"></div></div></div></article>
+    <article class="card"><div class="tag">Practical 06 · Scale</div><h3>Pulse Animation</h3><p>The glowing circle repeatedly grows and returns to its normal size.</p><div class="demo"><div class="pulse"></div></div></article>
+  </section>
+  <div class="section-title"><h2>Modern card design</h2></div>
+  <section class="grid">
+    <article class="card"><div class="tag">Practical 07 · Backdrop filter</div><h3>Glassmorphism Card</h3><p>A transparent surface uses blur, RGBA color, and rounded corners.</p><div class="demo glass-demo"><div class="glass"><strong>Frosted glass effect</strong><br><small>A little blur makes it feel modern.</small></div></div></article>
+    <article class="card"><div class="tag">Practical 08 · Combine everything</div><h3>Modern Animated Course Card</h3><p>Transitions, hover effects, transform, box-shadow, and glass-inspired styling in one design.</p><div class="demo"><div class="course"><div class="course-top">✦ DESIGN & CODE</div><div class="course-body"><small>BEGINNER COURSE</small><h3>Creative Web Design</h3><p style="color:#68728a;margin:4px 0">Build beautiful websites with CSS.</p><button onclick="alert('Great! You explored the course card.')">Explore course</button></div></div></div></article>
+  </section>
+</main>
+<footer>Tip: Try changing the CSS values to create your own effects. Have fun experimenting!</footer>
+</body>
+</html>
