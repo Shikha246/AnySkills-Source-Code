@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- Makes the page scale correctly on phones, tablets, and desktops. -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Practical 5 - Flexbox Navigation Bar</title>
+
+  <!--
+    MAIN SETUP: Load Tailwind CSS from the CDN.
+    We use the CDN because it is the simplest setup for absolute beginners.
+    No npm package or configuration file is needed for these classroom demos.
+  -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100">
+
+  <header class="bg-blue-700 text-white px-6 py-4">
+
+    <!--
+      MAIN CONCEPT: Flexbox layout.
+      flex puts the logo and menu in one row.
+      justify-between pushes them to opposite sides.
+      items-center aligns them vertically.
+    -->
+    <nav class="max-w-6xl mx-auto flex justify-between items-center">
+      <h1 class="text-2xl font-bold">AnySkill Academy</h1>
+
+      <!-- A second flex container keeps menu links in one row. -->
+      <div class="flex gap-6">
+        <a href="#" class="hover:text-yellow-300">Home</a>
+        <a href="#" class="hover:text-yellow-300">Courses</a>
+        <a href="#" class="hover:text-yellow-300">About</a>
+        <a href="#" class="hover:text-yellow-300">Contact</a>
+      </div>
+    </nav>
+
+  </header>
+
+  <!-- OUTPUT AREA -->
+  <main class="p-10 text-center">
+    <h2 class="text-3xl font-bold text-gray-800">Welcome to Our Training Website</h2>
+  </main>
+
+</body>
+</html>

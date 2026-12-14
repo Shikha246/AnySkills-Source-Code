@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- Makes the page scale correctly on phones, tablets, and desktops. -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Practical 2 - Text Utility Classes</title>
+
+  <!--
+    MAIN SETUP: Load Tailwind CSS from the CDN.
+    We use the CDN because it is the simplest setup for absolute beginners.
+    No npm package or configuration file is needed for these classroom demos.
+  -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 p-8">
+
+  <!-- MAIN CONCEPT: Typography utilities control how text looks. -->
+  <main class="max-w-3xl mx-auto bg-white p-8 rounded-lg shadow">
+
+    <!-- Large, bold, centered blue heading. -->
+    <h1 class="text-4xl font-bold text-blue-700 text-center mb-6">
+      Learn Web Development
+    </h1>
+
+    <!-- A smaller heading creates visual hierarchy. -->
+    <h2 class="text-2xl font-semibold text-gray-800 mb-3">
+      Full Stack MERN Course
+    </h2>
+
+    <!-- Larger gray body text improves readability. -->
+    <p class="text-lg text-gray-600 mb-4">
+      Learn MongoDB, Express, React and Node.js with beginner-friendly practicals.
+    </p>
+
+    <!-- Green and medium-weight text highlights a positive notice. -->
+    <p class="text-sm text-green-600 font-medium">
+      Admissions are now open.
+    </p>
+
+  </main>
+
+</body>
+</html>

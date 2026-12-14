@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- Makes the page scale correctly on phones, tablets, and desktops. -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Practical 1 - Tailwind CSS Setup</title>
+
+  <!--
+    MAIN SETUP: Load Tailwind CSS from the CDN.
+    We use the CDN because it is the simplest setup for absolute beginners.
+    No npm package or configuration file is needed for these classroom demos.
+  -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 min-h-screen flex items-center justify-center">
+
+  <!-- MAIN CONCEPT: This card proves that Tailwind CSS is working. -->
+  <div class="bg-white p-8 rounded-lg shadow-md text-center">
+
+    <!--
+      text-3xl increases text size.
+      font-bold adds emphasis.
+      text-blue-600 applies the blue color.
+      mb-4 creates space below the heading.
+    -->
+    <h1 class="text-3xl font-bold text-blue-600 mb-4">
+      Tailwind CSS is Working!
+    </h1>
+
+    <!-- text-gray-600 makes supporting text softer than the heading. -->
+    <p class="text-gray-600">
+      This page is styled using Tailwind CSS utility classes.
+    </p>
+
+  </div>
+
+</body>
+</html>

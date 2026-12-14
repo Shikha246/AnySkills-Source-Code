@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- Makes the page scale correctly on phones, tablets, and desktops. -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Practical 6 - Grid Card Layout</title>
+
+  <!--
+    MAIN SETUP: Load Tailwind CSS from the CDN.
+    We use the CDN because it is the simplest setup for absolute beginners.
+    No npm package or configuration file is needed for these classroom demos.
+  -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 p-8">
+
+  <main class="max-w-6xl mx-auto">
+    <h1 class="text-3xl font-bold text-center mb-8">Popular Courses</h1>
+
+    <!--
+      MAIN CONCEPT: CSS Grid with Tailwind.
+      grid activates Grid.
+      grid-cols-3 creates three equal columns.
+      gap-6 adds equal space between cards.
+    -->
+    <section class="grid grid-cols-3 gap-6">
+
+      <article class="bg-white p-6 rounded-lg shadow">
+        <h2 class="text-xl font-bold mb-2">MERN Stack</h2>
+        <p class="text-gray-600">Learn full-stack JavaScript development.</p>
+      </article>
+
+      <article class="bg-white p-6 rounded-lg shadow">
+        <h2 class="text-xl font-bold mb-2">Python Programming</h2>
+        <p class="text-gray-600">Build programming skills from the basics.</p>
+      </article>
+
+      <article class="bg-white p-6 rounded-lg shadow">
+        <h2 class="text-xl font-bold mb-2">Digital Marketing</h2>
+        <p class="text-gray-600">Learn practical online marketing skills.</p>
+      </article>
+
+    </section>
+  </main>
+
+</body>
+</html>
