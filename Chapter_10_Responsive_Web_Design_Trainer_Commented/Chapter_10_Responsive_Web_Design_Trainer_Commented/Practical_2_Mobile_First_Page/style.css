@@ -1,0 +1,42 @@
+/* PRACTICAL 2 - MOBILE-FIRST DESIGN
+   MAIN CONCEPT: Write small-screen CSS first, then enhance larger screens. */
+
+* { box-sizing: border-box; } /* Makes width calculations easier */
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+}
+
+header {
+  padding: 25px;
+  text-align: center;
+  background: #222;
+  color: white;
+}
+
+/* MOBILE-FIRST BASE STYLE:
+   Cards stack naturally on small screens. */
+.cards { padding: 20px; }
+
+.card {
+  background: white;
+  margin-bottom: 15px;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+/* IMPORTANT RESPONSIVE SYNTAX:
+   min-width means "apply these rules from this width upward". */
+@media (min-width: 768px) {
+  .cards {
+    display: flex; /* Places cards in one row */
+    gap: 20px;
+  }
+
+  .card {
+    flex: 1;       /* Gives each card equal available width */
+    margin-bottom: 0;
+  }
+}

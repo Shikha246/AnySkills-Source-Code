@@ -1,0 +1,36 @@
+/* PRACTICAL 4 - RESPONSIVE TWO-COLUMN LAYOUT
+   MAIN CONCEPT: One column on mobile, two columns on wider screens. */
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+}
+
+.layout {
+  width: 90%;
+  max-width: 1000px;
+  margin: 40px auto;
+}
+
+/* MOBILE OUTPUT: sections stack vertically by default. */
+.column {
+  background: white;
+  padding: 25px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+}
+
+@media (min-width: 768px) {
+  .layout {
+    display: flex; /* MAIN CHANGE: creates columns */
+    gap: 20px;
+  }
+
+  .column {
+    flex: 1;       /* Equal column widths */
+    margin-bottom: 0;
+  }
+}

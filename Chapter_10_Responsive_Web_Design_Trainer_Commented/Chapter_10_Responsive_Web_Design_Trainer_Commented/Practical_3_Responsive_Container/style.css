@@ -1,0 +1,18 @@
+/* PRACTICAL 3 - RESPONSIVE CONTAINER
+   MAIN CONCEPT: Combine flexible width with max-width. */
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #eee;
+}
+
+.container {
+  width: 90%;         /* Flexible: follows available screen width */
+  max-width: 1000px;  /* WHY: prevents overly wide content on large screens */
+  margin: 50px auto;  /* auto left/right centers the container */
+  padding: 30px;
+  background: white;
+  border-radius: 10px;
+  box-sizing: border-box;
+}

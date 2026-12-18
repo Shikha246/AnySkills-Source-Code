@@ -1,0 +1,30 @@
+/* PRACTICAL 1 - FIRST MEDIA QUERY
+   MAIN CONCEPT: Apply CSS only when the screen is 600px or smaller. */
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: lightblue; /* Default larger-screen background */
+}
+
+.box {
+  width: 80%;
+  margin: 60px auto;
+  padding: 30px;
+  text-align: center;
+  background: white;
+  border-radius: 10px;
+}
+
+h1 { font-size: 36px; }
+
+/* IMPORTANT RESPONSIVE SYNTAX:
+   max-width means "apply these rules at this width or below". */
+@media (max-width: 600px) {
+  body { background: lightyellow; } /* Makes breakpoint easy to see */
+  h1 { font-size: 26px; }          /* Smaller text fits mobile better */
+  .box {
+    width: 90%;                    /* Uses more narrow-screen space */
+    padding: 20px;
+  }
+}

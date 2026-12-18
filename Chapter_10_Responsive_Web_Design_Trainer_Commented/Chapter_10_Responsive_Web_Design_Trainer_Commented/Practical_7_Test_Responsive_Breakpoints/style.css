@@ -1,0 +1,32 @@
+/* PRACTICAL 7 - RESPONSIVE BREAKPOINTS
+   MAIN CONCEPT: Use different CSS rules for different screen-width ranges. */
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #ffe4e4; /* Default mobile color */
+}
+
+.screen-info { padding: 50px 20px; }
+
+/* Hide all messages first. */
+.mobile, .tablet, .desktop { display: none; }
+
+/* Mobile is the default range. */
+.mobile { display: block; }
+
+/* CONDITION: 600px and above */
+@media (min-width: 600px) {
+  body { background: #fff4c2; }
+  .mobile { display: none; }
+  .tablet { display: block; }
+}
+
+/* CONDITION: 900px and above
+   These later rules override the tablet message. */
+@media (min-width: 900px) {
+  body { background: #dcf8dc; }
+  .tablet { display: none; }
+  .desktop { display: block; }
+}
