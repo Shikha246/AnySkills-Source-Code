@@ -1,0 +1,55 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  font-family: Arial, sans-serif;
+  background: #fdf4ff;
+}
+
+.page {
+  width: min(90%, 700px);
+  text-align: center;
+}
+
+.track {
+  width: 100%;
+  height: 130px;
+  margin-top: 30px;
+  padding: 15px;
+  border-radius: 14px;
+  background: white;
+  overflow: hidden;
+}
+
+.box {
+  width: 80px;
+  height: 80px;
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+  background: #c026d3;
+  color: white;
+  font-weight: bold;
+
+  /*
+    MAIN CONCEPT:
+    alternate makes the next cycle run in the opposite direction.
+  */
+  animation: move-box 3s ease-in-out infinite alternate;
+}
+
+/* translateX moves the box horizontally. */
+@keyframes move-box {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(500px);
+  }
+}

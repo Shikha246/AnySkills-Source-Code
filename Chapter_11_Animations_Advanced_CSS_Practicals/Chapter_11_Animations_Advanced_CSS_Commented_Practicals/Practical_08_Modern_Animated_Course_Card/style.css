@@ -1,0 +1,124 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  font-family: Arial, sans-serif;
+  color: white;
+  background:
+    radial-gradient(circle at 20% 20%, rgba(59, 130, 246, 0.65), transparent 35%),
+    radial-gradient(circle at 80% 80%, rgba(168, 85, 247, 0.55), transparent 35%),
+    linear-gradient(135deg, #0f172a, #1e293b);
+}
+
+.page {
+  width: min(90%, 460px);
+}
+
+.course-card {
+  position: relative;
+  padding: 34px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 24px;
+
+  /* Glassmorphism surface. */
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.28);
+
+  /*
+    MAIN CONCEPT:
+    Several properties transition together.
+  */
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease,
+    border-color 0.35s ease;
+}
+
+/* Card hover creates lift, scale, and stronger depth. */
+.course-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 24px 55px rgba(0, 0, 0, 0.38);
+  border-color: rgba(255, 255, 255, 0.45);
+}
+
+.course-icon {
+  width: 90px;
+  height: 90px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 24px;
+  border-radius: 22px;
+  background: linear-gradient(135deg, #22c55e, #06b6d4);
+  font-weight: bold;
+  transition: transform 0.35s ease;
+}
+
+/*
+  When the parent card is hovered,
+  this child icon also transforms.
+*/
+.course-card:hover .course-icon {
+  transform: rotate(6deg) scale(1.08);
+}
+
+.badge {
+  position: absolute;
+  top: 24px;
+  right: 24px;
+  padding: 7px 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.18);
+  font-size: 13px;
+
+  /* Automatic animation needs no hover. */
+  animation: pulse-badge 1.5s ease-in-out infinite;
+}
+
+.course-card p {
+  line-height: 1.6;
+  color: #e2e8f0;
+}
+
+.course-card ul {
+  padding-left: 20px;
+  line-height: 1.9;
+}
+
+.course-button {
+  width: 100%;
+  padding: 13px 18px;
+  margin-top: 14px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(90deg, #22c55e, #06b6d4);
+  color: #06202a;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+/* The button has its own hover feedback. */
+.course-button:hover {
+  transform: scale(1.04);
+  filter: brightness(1.10);
+}
+
+/* Pulse animation for the Popular badge. */
+@keyframes pulse-badge {
+  0%, 100% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.08);
+  }
+}
