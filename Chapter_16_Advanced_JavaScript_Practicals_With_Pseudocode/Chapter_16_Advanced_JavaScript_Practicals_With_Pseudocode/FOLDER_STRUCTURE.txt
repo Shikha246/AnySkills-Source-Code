@@ -1,0 +1,57 @@
+Chapter_16_Advanced_JavaScript_Practicals_With_Pseudocode/
+├── README.md
+├── FOLDER_STRUCTURE.txt
+├── Practical_01_Create_and_Access_Array/
+│   ├── index.html
+│   ├── style.css
+│   ├── script.js
+│   ├── PSEUDOCODE.md
+│   └── README.md
+├── Practical_02_Modify_an_Array/
+│   ├── index.html
+│   ├── style.css
+│   ├── script.js
+│   ├── PSEUDOCODE.md
+│   └── README.md
+├── Practical_03_Create_Student_Object/
+│   ├── index.html
+│   ├── style.css
+│   ├── script.js
+│   ├── PSEUDOCODE.md
+│   └── README.md
+├── Practical_04_Array_of_Objects/
+│   ├── index.html
+│   ├── style.css
+│   ├── script.js
+│   ├── PSEUDOCODE.md
+│   └── README.md
+├── Practical_05_Arrow_Functions/
+│   ├── index.html
+│   ├── style.css
+│   ├── script.js
+│   ├── PSEUDOCODE.md
+│   └── README.md
+├── Practical_06_Array_Destructuring/
+│   ├── index.html
+│   ├── style.css
+│   ├── script.js
+│   ├── PSEUDOCODE.md
+│   └── README.md
+├── Practical_07_Object_Destructuring/
+│   ├── index.html
+│   ├── style.css
+│   ├── script.js
+│   ├── PSEUDOCODE.md
+│   └── README.md
+├── Practical_08_Template_Literals/
+│   ├── index.html
+│   ├── style.css
+│   ├── script.js
+│   ├── PSEUDOCODE.md
+│   └── README.md
+└── Practical_09_Integrated_Student_Course_List/
+    ├── index.html
+    ├── style.css
+    ├── script.js
+    ├── PSEUDOCODE.md
+    └── README.md
