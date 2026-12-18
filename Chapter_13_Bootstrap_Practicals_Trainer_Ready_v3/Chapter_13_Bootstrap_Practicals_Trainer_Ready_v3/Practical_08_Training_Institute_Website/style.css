@@ -1,0 +1,29 @@
+/*
+  MAIN CONCEPT:
+  Bootstrap handles most styling.
+
+  This file shows how small custom CSS rules
+  can be added on top of Bootstrap.
+*/
+
+/* Gives the hero area a soft background. */
+.hero-section {
+  background: #f8f9fa;
+}
+
+/* Adds a small hover effect to cards. */
+.card {
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+/*
+  Prevents headings from hiding behind the sticky navbar
+  after a navigation link is clicked.
+*/
+section {
+  scroll-margin-top: 70px;
+}

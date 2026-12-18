@@ -1,0 +1,53 @@
+/*
+  MAIN CONCEPT:
+  Handle the registration form and show feedback.
+*/
+
+/*
+  VARIABLES:
+  Store references to the form and output message.
+*/
+const form = document.getElementById("registrationForm");
+const successMessage = document.getElementById("successMessage");
+
+/*
+  EVENT HANDLER:
+  This function runs when the form is submitted.
+*/
+form.addEventListener("submit", function (event) {
+
+  /*
+    FORM HANDLING:
+    Stop the normal page refresh.
+  */
+  event.preventDefault();
+
+  /*
+    OUTPUT:
+    Remove d-none so the success message appears.
+  */
+  successMessage.classList.remove("d-none");
+
+  /*
+    Reset the form after submission.
+  */
+  form.reset();
+});
+
+/*
+  CONDITIONS:
+  No custom if/else is needed because required fields
+  use built-in HTML validation.
+
+  LOOPS:
+  No JavaScript loop is required in this practical.
+
+  API CALLS:
+  No API is used.
+
+  STATE / DATA CREATION:
+  No framework state is required because this is plain JavaScript.
+
+  COMPONENT LOGIC:
+  Bootstrap components are created using HTML classes.
+*/
