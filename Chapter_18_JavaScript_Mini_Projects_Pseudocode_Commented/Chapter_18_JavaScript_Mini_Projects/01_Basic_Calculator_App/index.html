@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Basic Calculator App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Basic Calculator</h1>
+    <p class="note">Enter two numbers, choose an operation, and see the result.</p>
+
+    <!-- These inputs collect numeric values from the user. -->
+    <div class="inputs">
+      <input id="number1" type="number" placeholder="First number">
+      <input id="number2" type="number" placeholder="Second number">
+    </div>
+
+    <!-- Each button calls the same JavaScript function with a different operator. -->
+    <div class="buttons">
+      <button data-operation="add">Add</button>
+      <button data-operation="subtract">Subtract</button>
+      <button data-operation="multiply">Multiply</button>
+      <button data-operation="divide">Divide</button>
+    </div>
+
+    <!-- JavaScript updates this element to show the final output. -->
+    <h2 id="result">Result: --</h2>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

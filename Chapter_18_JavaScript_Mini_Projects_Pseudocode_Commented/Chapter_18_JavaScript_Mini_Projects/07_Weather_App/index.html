@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container weather-card">
+    <h1>Weather App</h1>
+    <p class="note">Search a city to view its current weather.</p>
+
+    <!-- FORM HANDLING: The city name is submitted without reloading the page. -->
+    <form id="weatherForm" class="weather-form">
+      <input id="cityInput" type="text" placeholder="Example: Bengaluru" autocomplete="off">
+      <button type="submit">Search</button>
+    </form>
+
+    <p id="status" class="status">Enter a city name.</p>
+
+    <!-- OUTPUT AREA: Hidden until valid weather data has been received. -->
+    <section id="weatherResult" class="result" hidden>
+      <h2 id="placeName"></h2>
+      <p><strong>Temperature:</strong> <span id="temperature"></span></p>
+      <p><strong>Feels like:</strong> <span id="feelsLike"></span></p>
+      <p><strong>Wind speed:</strong> <span id="windSpeed"></span></p>
+      <p><strong>Condition:</strong> <span id="condition"></span></p>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

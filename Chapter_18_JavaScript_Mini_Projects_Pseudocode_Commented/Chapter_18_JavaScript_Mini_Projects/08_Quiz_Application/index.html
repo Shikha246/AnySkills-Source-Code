@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz Application</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container quiz-card">
+    <h1>JavaScript Quiz</h1>
+    <p id="progress" class="note"></p>
+    <h2 id="questionText"></h2>
+
+    <!-- JavaScript creates answer buttons inside this container. -->
+    <div id="answerButtons" class="answers"></div>
+
+    <p id="feedback" class="feedback"></p>
+    <button id="nextButton" hidden>Next Question</button>
+
+    <!-- The final result is shown only after the quiz finishes. -->
+    <section id="resultBox" class="result-box" hidden>
+      <h2 id="scoreText"></h2>
+      <button id="restartButton">Restart Quiz</button>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="500" viewBox="0 0 900 500">
+<rect width="900" height="500" fill="#dcfce7"/>
+<circle cx="720" cy="110" r="55" fill="#ffffff" opacity="0.85"/>
+<path d="M0 390 L210 170 L390 360 L540 210 L900 420 L900 500 L0 500 Z" fill="#64748b" opacity="0.65"/>
+<path d="M0 430 L240 280 L440 420 L610 310 L900 450 L900 500 L0 500 Z" fill="#334155" opacity="0.7"/>
+<text x="55" y="75" font-family="Arial" font-size="42" font-weight="bold" fill="#0f172a">Green Valley</text>
+<text x="58" y="115" font-family="Arial" font-size="20" fill="#334155">A simple green landscape</text>
+</svg>
